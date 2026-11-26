@@ -13,7 +13,7 @@ that a manager would let it stand.
 > unread messages ahead of yours, I look forward to pretending I
 > answered it promptly.
 
-One sentence, 157 characters. The honesty is a concrete number (4,127
+One sentence, 151 characters. The honesty is a concrete number (4,127
 unread messages) plus a private admission (the sender will fake
 promptness); the politeness is the warm frame ("Thank you", "I look
 forward to"); the turn of phrase is "pretending I answered it
